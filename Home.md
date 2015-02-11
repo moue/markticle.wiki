@@ -1,6 +1,6 @@
 Markticle is based off the tutorial, [Creating A “Save For Later” Chrome Extension With Modern Web Tools](http://www.smashingmagazine.com/2014/11/17/creating-save-later-chrome-extension-modern-web-tools/) by [Daniel Sternlicht](https://twitter.com/dsternlicht). 
 
-Unfortunately, not all of the code snippits in this tutorial actually work, and I've had to do a fair amount of tinkering so far. 
+Unfortunately, not all of the code snippits in this tutorial actually works, and I've had to do a fair amount of tinkering so far. 
 
 Right now, I am having trouble with the following step:
 
